@@ -14,6 +14,9 @@ with some special additions:
   This is because we avoid "/" at the end of URLs.
   Relative links would go one directory too high.
 
+* If you want italics, use &lt;em&gt;. The i-tag is used for icon fonts, such as
+  font-awesome.
+
 ## Rules of thumb
 
 * Keep code valid and foolproof. People love to copy-paste code.
