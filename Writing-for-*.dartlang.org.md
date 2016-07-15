@@ -17,6 +17,9 @@ with some special additions:
 * If you want italics, use &lt;em&gt;. The i-tag is used for icon fonts, such as
   font-awesome.
 
+* **Don't edit redirects in firebase.json.**
+  [Filip](https://github.com/filiph) generates the redirects from a spreadsheet. 
+
 ## Rules of thumb
 
 * Keep code valid and foolproof. People love to copy-paste code.
