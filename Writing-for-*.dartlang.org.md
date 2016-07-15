@@ -8,6 +8,8 @@ with some special additions:
 [PENDING: link to [Gotchas](#gotchas) and
 [rules of thumb](#rules-of-thumb). Add more stuff.]
 
+For commands to use, see the [README](https://github.com/dart-lang/site-www#the-dart-language-site-wwwdartlangorg).
+
 ## Gotchas
 
 * index.html & index.md pages MUST have absolute links, not relative links.
