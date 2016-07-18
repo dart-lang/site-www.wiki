@@ -10,6 +10,22 @@ with some special additions:
 
 For commands to use, see the [README](https://github.com/dart-lang/site-www#the-dart-language-site-wwwdartlangorg).
 
+## Suggested workflow
+
+Open **two** terminals. In the first one, go to the project directory and run:
+
+```
+$ jekyll build --watch
+```
+
+Jekyll will watch your changes and rebuild as needed but won't try to serve the site on localhost. In the second terminal, go to the project directory and run:
+
+```
+$ firebase serve --port 4000
+```
+
+Since we host on Firebase, this makes sure everything works as closely to production as possible. Firebase hosting behaves very differently from Jekyll's WEBrick server, and our redirects in `firebase.json` obviously only work with Firebase.
+
 ## Gotchas
 
 * index.html & index.md pages MUST have absolute links, not relative links.
