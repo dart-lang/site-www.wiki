@@ -24,7 +24,10 @@ Jekyll will watch your changes and rebuild as needed but won't try to serve the 
 $ firebase serve --port 4000
 ```
 
-Since we host on Firebase, this makes sure everything works as closely to production as possible. Firebase hosting behaves very differently from Jekyll's WEBrick server, and our redirects in `firebase.json` obviously only work with Firebase.
+Since we host on Firebase, this makes sure everything works as
+closely to production as possible. Firebase hosting behaves very
+differently from Jekyll's WEBrick server, and our redirects in
+`firebase.json` obviously only work with Firebase.
 
 ## Gotchas
 
@@ -36,7 +39,7 @@ Since we host on Firebase, this makes sure everything works as closely to produc
   font-awesome.
 
 * **Don't edit redirects in firebase.json.**
-  [Filip](https://github.com/filiph) generates the redirects from a spreadsheet. 
+  [Filip](https://github.com/filiph) generates the redirects from a spreadsheet.
 
 ## Rules of thumb
 
@@ -85,6 +88,10 @@ js:
 ---
 ```
 
+The **permalink:** tag is not required for non-index files
+inside of collections, such as articles, tutorials, codelabs, and guides.
+The permalink is required for all other files and all index files.
+
 The **permalink:** tag must not end with a `/`.
 It's `/install`, not `/install/`.
 
@@ -99,6 +106,12 @@ Add an **image:** tag to replace the default sharing image. For example:
 ```
 image: https://www.dartlang.org/samples/images/frontpage-sample.png
 ```
+If a file contained obsolete content, but we aren't ready to remove
+it entirely, watermark the page using **obsolete: true**.
+
+There are other YAML fields used by specific collections, such
+as **nextpage:**, **prevpage:**, **written:**, **updated:**,
+and **category**.
 
 ## Images
 
