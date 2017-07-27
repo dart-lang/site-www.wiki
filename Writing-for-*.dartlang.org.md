@@ -5,23 +5,24 @@ with some special additions:
 * [Images](#images)
 * ...
 
-[PENDING: link to [Gotchas](#gotchas) and
-[rules of thumb](#rules-of-thumb). Add more stuff.]
+Other resources:
 
-For commands to use, see the [README](https://github.com/dart-lang/site-www#the-dart-language-site-wwwdartlangorg).
+* [Google Developer Documentation Style Guide](https://developers.google.com/style/)
+* [README](https://github.com/dart-lang/site-www#the-dart-language-site-wwwdartlangorg)
+  (has build instructions for this site)
 
 
 ## Gotchas
 
+* Don't put "/" at the end of URLs for this site.
+
 * index.html & index.md pages MUST have absolute links, not relative links.
-  This is because we avoid "/" at the end of URLs.
-  Relative links would go one directory too high.
+  This is a side effect of avoiding "/" at the end of URLs:
+  relative links would go one directory too high.
 
 * If you want italics, use &lt;em&gt;. The i-tag is used for icon fonts, such as
   font-awesome.
 
-* **Don't edit redirects in firebase.json.**
-  [Filip](https://github.com/filiph) generates the redirects from a spreadsheet.
 
 ## Rules of thumb
 
@@ -37,7 +38,6 @@ For commands to use, see the [README](https://github.com/dart-lang/site-www#the-
     Instead, change the version string to either **stable** or **dev**:
       * [https://api.dartlang.org/stable/dart-core/Object-class.html](https://api.dartlang.org/stable/dart-core/Object-class.html)
       * [https://api.dartlang.org/dev/dart-core/Object-class.html](https://api.dartlang.org/dev/dart-core/Object-class.html)
-
 
 ## Top matter (YAML)
 
