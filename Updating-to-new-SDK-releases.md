@@ -6,10 +6,15 @@ After the SDK is updated, consider doing the following:
 
 * Updating the version displayed in the Dart 2 dropdown.  
   To do this, from the top directory edit `src/_data/pkg-vers.json`.
-* Updating the version used by Dart tools [PENDING: check].  
-  To do this, from the top directory edit `pubspec.yaml`.
+* **Temporarily** updating `.travis.yml` to not test the dev channel if its lagging the stable channel
+  causes test failures. (If you do this, file a bug to remind yourself to restore dev channel tests.)
 * Adding a banner to point to the release announcement.  
   [PENDING: example PR goes here]
+
+Consider NOT updating the following:
+* The SDK version used by repo tools.  
+  This is controlled by the topmost `pubspec.yaml`. Unless you're updating the tools,
+  there's no need to update this.
 
 ## Testing a proposed SDK release
 
