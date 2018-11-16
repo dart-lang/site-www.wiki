@@ -1,6 +1,19 @@
-The `.travis.yml` file determines which SDK releases Travis uses to test source code.
+This page covers the procedures you might not remember to do when a new Dart SDK comes out. It doesn't cover the more obvious changes you might need to make to text and examples.
+
+Before the SDK is updated, consider testing the proposed release against the site's source code. This is easy to do on Travis, and just a bit harder to do locally.
+
+After the SDK is updated, consider doing the following:
+
+* Updating the version displayed in the Dart 2 dropdown.  
+  To do this, from the top directory edit `src/_data/pkg-vers.json`.
+* Updating the version used by Dart tools [PENDING: check].  
+  To do this, from the top directory edit `pubspec.yaml`.
+* Adding a banner to point to the release announcement.  
+  [PENDING: example PR goes here]
 
 ## Testing a proposed SDK release
+
+The `.travis.yml` file determines which SDK releases Travis uses to test source code.
 
 Create a PR that changes the `dart` line in `.travis.yml` to include the new release. For example, to test the proposed 2.1.0 release, which lives under http://gsdview.appspot.com/dart-archive/channels/stable/raw/2.1.0/sdk/, change `dev` to `stable/raw/2.1.0`:
 
