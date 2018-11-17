@@ -1,6 +1,8 @@
 This page covers the procedures you might not remember to do when a new Dart SDK comes out. It doesn't cover the more obvious changes you might need to make to text and examples.
 
-Before the SDK is updated, consider testing the proposed release against the site's source code. This is easy to do on Travis, and just a bit harder to do locally.
+## What (not) to do
+
+Before the SDK is updated, consider testing the proposed release against the site's source code. This is easy to do on Travis, and just a bit harder to do locally. Instructions are in the next section.
 
 After the SDK is updated, consider doing the following:
 
