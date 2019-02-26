@@ -9,13 +9,13 @@ Here's what else you might _also_ want to do:
 
 * After the SDK is updated, consider doing the following:
 
-  * Updating the version displayed in the Dart 2 dropdown.  
+  * Update the version displayed in the Dart 2 dropdown.  
     To do this, from the top directory edit `src/_data/pkg-vers.json`.
-  * **Temporarily** updating `.travis.yml` to not test the dev channel if its lagging the stable channel
+  * **Temporarily** update `.travis.yml` to not test the dev channel if its lagging the stable channel
     causes test failures. (If you do this, file a bug to remind yourself to restore dev channel tests.)
     For an example, see [this commit](https://github.com/dart-lang/site-www/commit/d458def810fcc57c0577c524baeb0ec22c2b68fd#diff-354f30a63fb0907d4ad57269548329e3).
-  * Adding a banner to point to the release announcement.  
-    [PENDING: example PR goes here]
+  * Add a banner to point to the release announcement.  
+    For an example of adding the banner, see [PR #1234](https://github.com/dart-lang/site-www/pull/1234).
 
 * Consider NOT updating the following:
   * The SDK version used by repo tools.  
