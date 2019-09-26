@@ -9,15 +9,19 @@ Here's what else you might _also_ want to do:
 
 * After the SDK is updated, consider doing the following:
 
-  * Update the version displayed in the Dart 2 dropdown.  
-    To do this, from the top directory edit `src/_data/pkg-vers.json`.
-  * Update the version in examples' pubspec.yaml files.  
-    Here's one way to find these: `fgrep -R "sdk:" examples | grep pubspec.yaml` 
-  * **Temporarily** update `.travis.yml` to not test the dev channel if its lagging the stable channel
-    causes test failures. (If you do this, file a bug to remind yourself to restore dev channel tests.)
-    For an example, see [this commit](https://github.com/dart-lang/site-www/commit/d458def810fcc57c0577c524baeb0ec22c2b68fd#diff-354f30a63fb0907d4ad57269548329e3).
   * Add a banner to point to the release announcement.  
     For an example of adding the banner, see [PR #1234](https://github.com/dart-lang/site-www/pull/1234).
+  * Update the version displayed in the Dart 2 dropdown.  
+    To do this, from the top directory edit `src/_data/pkg-vers.json`.
+  * If necessary, update the min SDK in examples' pubspec.yaml files.
+    You don't need to update the SDK constraint every time, but if you (for example)
+    used a `-dev` modifier to make the build work,
+    then you should instead specify the stable release.  
+    Here's one way to find SDK constraints: `fgrep -R "sdk:" examples | grep pubspec.yaml` 
+  * If the dev channel is lagging the stable channel and that causes test failures,
+    **temporarily** update `.travis.yml` to not test the dev channel.
+    If you do this, file a bug to remind yourself to restore dev channel tests.
+    For an example, see [this commit](https://github.com/dart-lang/site-www/commit/d458def810fcc57c0577c524baeb0ec22c2b68fd#diff-354f30a63fb0907d4ad57269548329e3).
 
 * Consider NOT updating the following:
   * The SDK version used by repo tools.  
