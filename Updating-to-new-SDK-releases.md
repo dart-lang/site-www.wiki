@@ -11,6 +11,8 @@ Here's what else you might _also_ want to do:
 
   * Update the version displayed in the Dart 2 dropdown.  
     To do this, from the top directory edit `src/_data/pkg-vers.json`.
+  * Update the version in examples' pubspec.yaml files.  
+    Here's one way to find these: `fgrep -R "sdk:" examples | grep pubspec.yaml` 
   * **Temporarily** update `.travis.yml` to not test the dev channel if its lagging the stable channel
     causes test failures. (If you do this, file a bug to remind yourself to restore dev channel tests.)
     For an example, see [this commit](https://github.com/dart-lang/site-www/commit/d458def810fcc57c0577c524baeb0ec22c2b68fd#diff-354f30a63fb0907d4ad57269548329e3).
