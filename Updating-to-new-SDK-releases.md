@@ -11,8 +11,6 @@ Here's what else you might _also_ want to do:
 
   * Add a banner to point to the release announcement.  
     For an example of adding the banner, see [PR #1234](https://github.com/dart-lang/site-www/pull/1234).
-  * Update the version displayed in the Dart 2 dropdown.  
-    To do this, from the top directory edit `src/_data/pkg-vers.json`.
   * If necessary, update the min SDK in examples' pubspec.yaml files.
     You don't need to update the SDK constraint every time, but if you (for example)
     used a `-dev` modifier to make the build work,
