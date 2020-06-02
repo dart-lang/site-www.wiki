@@ -20,7 +20,7 @@ Here's what else you might _also_ want to do:
     **temporarily** update `.travis.yml` to not test the dev channel.
     If you do this, file a bug to remind yourself to restore dev channel tests.
     For an example, see [this commit](https://github.com/dart-lang/site-www/commit/d458def810fcc57c0577c524baeb0ec22c2b68fd#diff-354f30a63fb0907d4ad57269548329e3).
-  * Update the SDK version used for analysis, which is visible in https://dart.dev/tools/sdk.
+  * Update the SDK version in src/_data/pkg-vers.json, which is visible in https://dart.dev/tools/sdk and used in links to API docs (via `{{site.data.pkg-vers.SDK.channel}}`.
     For an example,
     see [PR #2462](https://github.com/dart-lang/site-www/pull/2462).
 
