@@ -17,6 +17,7 @@ You might also want to do the following:
 * Add a banner to point to the release announcement.
   For an example of adding the banner, see [PR #1234](https://github.com/dart-lang/site-www/pull/1234).
 * If necessary, update the min SDK in examples' pubspec.yaml files.
+* Update the Wikipedia page to [display the new release number](https://github.com/dart-lang/site-www/wiki/Updating-wikipedia-for-a-new-Dart-SDK-release).
 
 Consider NOT updating the following:
 
