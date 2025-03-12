@@ -98,11 +98,7 @@ For changes beyond simple text and CSS tweaks,
 we recommend running the site locally to
 enable an edit-refresh cycle. 
 
-#### Get the prerequisites
-
-Install the following tools to build and develop the site:
-
-##### Dart
+#### Install Dart
 
 The latest stable release of Dart is required to build the site
 and run its tooling. This can be the Dart included in the Flutter SDK.
@@ -116,7 +112,7 @@ and already the latest stable version:
 dart --version
 ```
 
-##### Node.js
+#### Install Node.js
 
 The **latest** stable LTS release of Node.js is required to build the site.
 If you don't have Node.js or need to update, download your
