@@ -5,24 +5,26 @@
 Thanks for thinking about helping with [dart.dev][www]!
 You can contribute in a few ways.
 
-* **Fix typos.** The GitHub UI makes it easy to contribute small fixes, and
-  you'll get credit for your contribution! To begin, click the **page icon**
-  at the upper right of the page. Then click the **pencil icon** to start
-  editing the file. Once you've fixed the typo, commit your changes to a new
-  branch in your forked repository and create a **pull request.**
+* **Report an issue.** If you find an issue larger than a small
+  typo, we'd love for you to report it (and fix it if you want).
+  To report an issue, go to the [Report issues][] page and
+  create the issue. 
 
-  Once we've reviewed and approved your change, we'll merge it. Normally, we'll
-  review your fix within one working day, and your fix will appear online less
-  than an hour after we merge your PR.
+* **Fix a typo.** The GitHub UI makes it easy to contribute small fixes, and
+  you'll get credit for your contribution! To learn more, see
+  [Fix a small issue](#fix-a-small-issue).
 
-  **Note:** If this is your first contribution to
-  a Google project—_welcome!_—you'll need to [sign the CLA][].
+* **Fix a small known issue.** If you found an issue in the
+  [Issues](https://github.com/dart-lang/site-www/issues)
+  list and it's only going to require a few edits
+  (excluding code samples) on a page, see
+  [Fix a small issue](#fix-a-small-issue).
 
-* **[Report issues][].**
-
-* **Fix known issues.** These issues may or may not be easy to fix. Sometimes
-  they're issues that we don't have the expertise to fix, and we'd love to
-  work with a contributor who has the right skills.
+* **Fix a large known issue.** If you found an issue in the
+  [Issues](https://github.com/dart-lang/site-www/issues)
+  list and it's only going to require a few edits
+  (excluding code samples) on a page, see
+  [Fix a large issue](#fix-a-large-issue).
 
 More info:
 
@@ -35,10 +37,7 @@ More info:
   with some additional conventions that we try to document
   [in the site-shared repo][].
   In particular, we use [semantic line breaks][].
-* For more ways to contribute to Dart, see the
-  [dart-lang/sdk Contributing page][].
 
-[dart-lang/sdk Contributing page]: https://github.com/dart-lang/sdk/blob/main/CONTRIBUTING.md
 [GitHub pull request]: https://docs.github.com/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-pull-requests
 [Google Developer Documentation Style Guide]: https://developers.google.com/style/
 [in the site-shared repo]: https://github.com/dart-lang/site-shared/blob/main/doc
@@ -49,7 +48,30 @@ More info:
 [sign the CLA]: https://developers.google.com/open-source/cla/individual
 [www]: https://dart.dev
 
-## Fix a larger issue
+## Fix a small issue
+
+If you have found a small issue, such as a typo or a
+paragraph on one page that needs to be fixed, and no
+code samples need to be updated, follow the steps in
+this section. 
+
+1. Click the **page icon** at the upper right of
+   the page.
+2. Click the **pencil icon** to start editing the
+   file.
+3. Update the text in the file.
+4. Commit your changes to a new branch in your
+   forked repository and create a **pull request.**
+5. We'll review your change. If we like the change,
+   we'll approve and merge it. Normally, we'll
+   review your fix within one working day, and
+   your fix will appear online less than an hour
+   after we merge your PR.
+
+**Note:** If this is your first contribution to
+a Google project—_welcome!_—you'll need to [sign the CLA][].
+
+## Fix a large issue
 
 If you have an issue that you want to fix,
 look for that issue in [Issues](https://github.com/dart-lang/site-www/issues)
@@ -67,21 +89,20 @@ if you updated any code samples, you will
 need to test your changes. To learn more
 see the following sections.
 
-> [!IMPORTANT]  
-> If you are cloning this repository locally,
-> follow the below instruction on cloning with its submodule.
+**Note:** If this is your first contribution to
+a Google project—_welcome!_—you'll need to [sign the CLA][].
 
-## Build the site
+### Build the site
 
 For changes beyond simple text and CSS tweaks,
 we recommend running the site locally to
 enable an edit-refresh cycle. 
 
-### Get the prerequisites
+#### Get the prerequisites
 
 Install the following tools to build and develop the site:
 
-#### Dart
+##### Dart
 
 The latest stable release of Dart is required to build the site
 and run its tooling. This can be the Dart included in the Flutter SDK.
@@ -95,7 +116,7 @@ and already the latest stable version:
 dart --version
 ```
 
-#### Node.js
+##### Node.js
 
 The **latest** stable LTS release of Node.js is required to build the site.
 If you don't have Node.js or need to update, download your
@@ -118,7 +139,7 @@ follow the update instructions for how you originally installed it.
 [Node.js download archive]: https://nodejs.org/en/download/
 [nvm]: https://github.com/nvm-sh/nvm
 
-### Clone this repo and its submodules
+#### Clone this repo and its submodules
 
 > [!NOTE]
 > This repository has git _submodules_, which affects how you clone it.
@@ -157,7 +178,7 @@ _choose one_ of the following submodule-cloning techniques:
 [cloning]: https://docs.github.com/repositories/creating-and-managing-repositories/cloning-a-repository
 [forking]: https://docs.github.com/pull-requests/collaborating-with-pull-requests/working-with-forks/fork-a-repo
 
-## Set up your local environment and serve changes
+### Set up your local environment and serve changes
 
 Before you continue setting up the site infrastructure,
 verify the correct versions of Dart and Node.js are set up and available by
@@ -244,9 +265,9 @@ following the instructions in [Get the prerequisites](#get-the-prerequisites).
 [`pnpm`]: https://pnpm.io/
 [pnpm-install]: https://pnpm.io/installation
 
-## Validate your changes
+### Validate your changes
 
-### Check documentation and example code
+#### Check documentation and example code
 
 If you've made changes to the code in the `/examples` or `/tool` directories,
 commit your work, then run the following command to
@@ -265,7 +286,7 @@ on the [Flutter contributors Discord][]!
 
 [Flutter contributors Discord]: https://github.com/flutter/flutter/wiki/Chat
 
-### Update code samples
+#### Update code samples
 
 If your PR changes Dart code within a page,
 you'll probably need to change the code in two places:
@@ -312,7 +333,7 @@ check out the [excerpt updater package documentation][].
 [`/src/content/language/variables.md`]: https://github.com/dart-lang/site-www/blob/main/src/content/language/variables.md
 [`/examples/misc/lib/language_tour/variables.dart`]: https://github.com/dart-lang/site-www/blob/main/examples/misc/lib/language_tour/variables.dart
 
-## [Optional] Deploy to a staging site
+### [Optional] Deploy to a staging site
 
 A site maintainer can automatically stage submitted pull requests.
 If you'd like to first stage the site yourself,
