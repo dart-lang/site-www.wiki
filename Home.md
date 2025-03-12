@@ -8,7 +8,7 @@ below guidelines on [Building the site](#build-the-site).
 To learn more about contributing to this repository,
 check out the [Contributing guidelines](CONTRIBUTING.md).
 
-# Contributing :heart:
+## Contributing :heart:
 
 Thanks for thinking about helping with [dart.dev][www]!
 You can contribute in a few ways.
