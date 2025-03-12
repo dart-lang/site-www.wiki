@@ -92,13 +92,7 @@ see the following sections.
 **Note:** If this is your first contribution to
 a Google project—_welcome!_—you'll need to [sign the CLA][].
 
-### Build the site
-
-For changes beyond simple text and CSS tweaks,
-we recommend running the site locally to
-enable an edit-refresh cycle. 
-
-#### Install Dart
+### Install Dart
 
 The latest stable release of Dart is required to build the site
 and run its tooling. This can be the Dart included in the Flutter SDK.
@@ -112,7 +106,7 @@ and already the latest stable version:
 dart --version
 ```
 
-#### Install Node.js
+### Install Node.js
 
 The **latest** stable LTS release of Node.js is required to build the site.
 If you don't have Node.js or need to update, download your
@@ -135,7 +129,7 @@ follow the update instructions for how you originally installed it.
 [Node.js download archive]: https://nodejs.org/en/download/
 [nvm]: https://github.com/nvm-sh/nvm
 
-#### Clone this repo and its submodules
+### Clone this repo and its submodules
 
 > [!NOTE]
 > This repository has git _submodules_, which affects how you clone it.
