@@ -129,7 +129,7 @@ follow the update instructions for how you originally installed it.
 [Node.js download archive]: https://nodejs.org/en/download/
 [nvm]: https://github.com/nvm-sh/nvm
 
-### Clone this repo and its submodules
+### Clone repo and submodules
 
 > [!NOTE]
 > This repository has git _submodules_, which affects how you clone it.
