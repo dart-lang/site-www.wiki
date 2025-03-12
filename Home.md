@@ -1,13 +1,5 @@
 # <img src="https://github.com/dart-lang/site-shared/blob/main/src/_assets/image/dart/logo/64.png" alt="Dart" width="28" height="28"/> The Dart language docs contribution guide
 
-## Overview
-
-We welcome contributions of all kinds!
-To set up the site locally, follow the
-below guidelines on [Building the site](#build-the-site).
-To learn more about contributing to this repository,
-check out the [Contributing guidelines](CONTRIBUTING.md).
-
 ## Contributing :heart:
 
 Thanks for thinking about helping with [dart.dev][www]!
