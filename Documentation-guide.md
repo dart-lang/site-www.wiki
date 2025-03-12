@@ -2,7 +2,7 @@ Coming soon.
 
 ## Variables for links
 
-Use variable to make sure you point to the right version of the API documentation.
+Use variables to make sure you point to the right version of the API documentation.
 
 | Variable | Result
 | -------- | ------- |
