@@ -255,28 +255,7 @@ following the instructions in [Get the prerequisites](#get-the-prerequisites).
 [`pnpm`]: https://pnpm.io/
 [pnpm-install]: https://pnpm.io/installation
 
-### Validate your changes
-
-#### Check documentation and example code
-
-If you've made changes to the code in the `/examples` or `/tool` directories,
-commit your work, then run the following command to
-verify it is up to date and matches the site standards.
-
-```terminal
-./dash_site check-all
-```
-
-If this script reports any errors or warnings,
-then address those issues and rerun the command.
-If you have any issues, leave a comment on your issue or pull request,
-and we'll try our best to help you.
-You can also chat with us on the `#hackers-devrel` channel
-on the [Flutter contributors Discord][]!
-
-[Flutter contributors Discord]: https://github.com/flutter/flutter/wiki/Chat
-
-#### Update code samples
+### Update code samples
 
 If your PR changes Dart code within a page,
 you'll probably need to change the code in two places:
@@ -322,6 +301,25 @@ check out the [excerpt updater package documentation][].
 [GitHub Actions]: https://docs.github.com/actions/learn-github-actions/understanding-github-actions
 [`/src/content/language/variables.md`]: https://github.com/dart-lang/site-www/blob/main/src/content/language/variables.md
 [`/examples/misc/lib/language_tour/variables.dart`]: https://github.com/dart-lang/site-www/blob/main/examples/misc/lib/language_tour/variables.dart
+
+### Validate links and example code
+
+If you've made changes to the code in the `/examples` or `/tool` directories,
+commit your work, then run the following command to
+verify it is up to date and matches the site standards.
+
+```terminal
+./dash_site check-all
+```
+
+If this script reports any errors or warnings,
+then address those issues and rerun the command.
+If you have any issues, leave a comment on your issue or pull request,
+and we'll try our best to help you.
+You can also chat with us on the `#hackers-devrel` channel
+on the [Flutter contributors Discord][]!
+
+[Flutter contributors Discord]: https://github.com/flutter/flutter/wiki/Chat
 
 ### [Optional] Deploy to a staging site
 
