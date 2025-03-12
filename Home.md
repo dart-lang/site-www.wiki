@@ -48,6 +48,13 @@ More info:
 [sign the CLA]: https://developers.google.com/open-source/cla/individual
 [www]: https://dart.dev
 
+## Code of conduct
+
+We pledge to maintain an open and welcoming environment.
+For details, see our [code of conduct][].
+
+[code of conduct]: https://dart.dev/community/code-of-conduct
+
 ## Fix a small issue
 
 If you have found a small issue, such as a typo or a
@@ -363,13 +370,6 @@ you can build a full version and upload it to Firebase.
 4. Navigate to your PR on GitHub and include the link of the staged version.
    Do consider adding a reference to the commit you staged,
    so that reviewers know if any further changes have been made.
-
-## A word about conduct
-
-We pledge to maintain an open and welcoming environment.
-For details, see our [code of conduct][].
-
-[code of conduct]: https://dart.dev/community/code-of-conduct
 
 ## site-shared docs
 
