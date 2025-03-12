@@ -274,7 +274,34 @@ on the [Flutter contributors Discord][]!
 
 [Flutter contributors Discord]: https://github.com/flutter/flutter/wiki/Chat
 
-### Refresh code excerpts
+### Update code samples
+
+If your PR changes Dart code within a page,
+you'll probably need to change the code in two places:
+
+1. In a `.md` file for the page.
+2. In a `.dart` file under the `/examples` directory.
+
+For example, say you want to change the following code in the
+[Variables documentation](https://dart.dev/language/variables):
+
+````
+<?code-excerpt "misc/lib/language_tour/variables.dart (var-decl)"?>
+```dart
+var name = 'Bob';
+```
+````
+
+Besides editing
+[`/src/content/language/variables.md`][]
+(which you can find by clicking the GitHub icon at the top right of the page),
+you'll also need to edit the `var-decl` region of
+[`/examples/misc/lib/language_tour/variables.dart`][].
+
+If you create a PR but forget to edit the Dart file,
+or if your changes don't analyze/test cleanly,
+the [GitHub Actions][] CI build will fail.
+Just update the PR, and GitHub Actions will run again.
 
 A build that fails with the error
 `Error: Some code excerpts needed to be updated!`
@@ -290,6 +317,9 @@ To learn more about creating, editing, and using code excerpts,
 check out the [excerpt updater package documentation][].
 
 [excerpt updater package documentation]: https://github.com/dart-lang/site-shared/tree/main/pkgs/excerpter#readme
+[GitHub Actions]: https://docs.github.com/actions/learn-github-actions/understanding-github-actions
+[`/src/content/language/variables.md`]: https://github.com/dart-lang/site-www/blob/main/src/content/language/variables.md
+[`/examples/misc/lib/language_tour/variables.dart`]: https://github.com/dart-lang/site-www/blob/main/examples/misc/lib/language_tour/variables.dart
 
 ## [Optional] Deploy to a staging site
 
@@ -333,44 +363,6 @@ you can build a full version and upload it to Firebase.
 4. Navigate to your PR on GitHub and include the link of the staged version.
    Do consider adding a reference to the commit you staged,
    so that reviewers know if any further changes have been made.
-
-
-## Updating code samples
-
-If your PR changes Dart code within a page,
-you'll probably need to change the code in two places:
-
-1. In a `.md` file for the page.
-2. In a `.dart` file under the `/examples` directory.
-
-For example, say you want to change the following code in the
-[Variables documentation](https://dart.dev/language/variables):
-
-````
-<?code-excerpt "misc/lib/language_tour/variables.dart (var-decl)"?>
-```dart
-var name = 'Bob';
-```
-````
-
-Besides editing
-[`/src/content/language/variables.md`][]
-(which you can find by clicking the GitHub icon at the top right of the page),
-you'll also need to edit the `var-decl` region of
-[`/examples/misc/lib/language_tour/variables.dart`][].
-
-If you create a PR but forget to edit the Dart file,
-or if your changes don't analyze/test cleanly,
-the [GitHub Actions][] CI build will fail.
-Just update the PR, and GitHub Actions will run again.
-
-If you followed the setup in the README,
-you can instead run `dart run dart_site refresh-excerpts`
-from the root directory of the repository to update the Markdown files.
-
-[GitHub Actions]: https://docs.github.com/actions/learn-github-actions/understanding-github-actions
-[`/src/content/language/variables.md`]: https://github.com/dart-lang/site-www/blob/main/src/content/language/variables.md
-[`/examples/misc/lib/language_tour/variables.dart`]: https://github.com/dart-lang/site-www/blob/main/examples/misc/lib/language_tour/variables.dart
 
 ## A word about conduct
 
