@@ -168,7 +168,7 @@ _choose one_ of the following submodule-cloning techniques:
 [cloning]: https://docs.github.com/repositories/creating-and-managing-repositories/cloning-a-repository
 [forking]: https://docs.github.com/pull-requests/collaborating-with-pull-requests/working-with-forks/fork-a-repo
 
-### Set up your local environment and serve changes
+### Preview changes locally
 
 Before you continue setting up the site infrastructure,
 verify the correct versions of Dart and Node.js are set up and available by
