@@ -49,28 +49,27 @@ More info:
 [sign the CLA]: https://developers.google.com/open-source/cla/individual
 [www]: https://dart.dev
 
-## Getting started
+## Fix a larger issue
 
-Start by looking for an [issue](https://github.com/dart-lang/site-www/issues)
-that catches your interest, or create an issue with your proposed change.
-Consider adding a comment to let everyone know that you're working on it, and
-feel free to ask any questions you have on the same issue.
+If you have an issue that you want to fix,
+look for that issue in [Issues](https://github.com/dart-lang/site-www/issues)
+and assign yourself to it. If the issue
+doesn't exist, create a new one and then
+assign yourself to it.
 
-To update this site, fork the repo, make your changes,
-and generate a pull request.
-For small, contained changes (such as style and typo fixes),
-you probably don't need to build this site.
-Often you can make changes using the GitHub UI.
-We can stage the changes automatically in your pull request.
+Next, fork the repo, make your changes,
+and generate a pull request. If your change
+involves code samples, adds/removes pages, or
+affects navigation, make sure to
+[build the site](#build-the-site) so that you
+can see your changes locally. Additionally,
+if you updated any code samples, you will
+need to test your changes. To learn more
+see the following sections.
 
 > [!IMPORTANT]  
 > If you are cloning this repository locally,
 > follow the below instruction on cloning with its submodule.
-
-If your change involves code samples, adds/removes pages, or affects navigation,
-do consider building and testing your work before submitting.
-
-If you want or need to build the site, follow the steps below.
 
 ## Build the site
 
