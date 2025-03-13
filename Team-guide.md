@@ -25,7 +25,7 @@ This is a guide for the Dart team members who are responsible for maintaining da
   This is controlled by the topmost `pubspec.yaml`. Unless you're updating the tools,
   there's no need to update this.
 
-## Test a proposed SDK release
+### Test a proposed SDK release
 
 1. Verify you have updated the checksums as outlined in the
    [Dart SDK and Node PPA Checksum values instructions](https://github.com/dart-lang/site-www#dart-sdk-and-node-ppa-checksum-values).
@@ -35,7 +35,7 @@ This is a guide for the Dart team members who are responsible for maintaining da
    $ make test
    ```
 
-## Update Wikipedia
+### Update Wikipedia
 
 Here's how to update the stable release info in the [Dart Wikipedia page](https://en.wikipedia.org/wiki/Dart_(programming_language)):
 
