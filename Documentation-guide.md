@@ -2,7 +2,7 @@ This is a work in progress.
 
 ## Style guide
 
-Follow the [Google Developer Documentation Style Guide][].
+Follow the [Google Developer Documentation Style Guide](https://developers.google.com/style).
 
 ## Variables
 
