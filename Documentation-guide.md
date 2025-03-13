@@ -1,4 +1,8 @@
-Coming soon.
+This is a work in progress.
+
+## Style guide
+
+Follow the [Google Developer Documentation Style Guide][].
 
 ## Variables
 
