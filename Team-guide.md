@@ -2,7 +2,6 @@ This is a guide for the Dart team members who are responsible for maintaining da
 
 ## Dart SDK launch steps
 
-
 ### Make these updates
 
 * If doc changes have occurred, update text and examples to reflect the new release.
@@ -26,7 +25,7 @@ This is a guide for the Dart team members who are responsible for maintaining da
   This is controlled by the topmost `pubspec.yaml`. Unless you're updating the tools,
   there's no need to update this.
 
-## Test the proposed SDK release
+## Test a proposed SDK release
 
 1. Verify you have updated the checksums as outlined in the
    [Dart SDK and Node PPA Checksum values instructions](https://github.com/dart-lang/site-www#dart-sdk-and-node-ppa-checksum-values).
