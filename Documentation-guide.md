@@ -48,3 +48,23 @@ See [Asides (notes, tips, warnings, ...)](https://github.com/dart-lang/site-shar
 ## Warnings
 
 See [Asides (notes, tips, warnings, ...)](https://github.com/dart-lang/site-shared/blob/main/doc/writing-for-dart-and-flutter-websites.md#asides)
+
+## Tabs
+
+```
+{% tabs "device-type-tabs" %}
+
+{% tab "Android" %}
+
+Android content here.
+
+{% endtab %}
+
+{% tab "iOS" %}
+
+iOS content here.
+
+{% endtab %}
+
+{% endtabs %}
+```
