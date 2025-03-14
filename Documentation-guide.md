@@ -21,7 +21,11 @@ See [Semantic line breaks (<=80 chars)](https://github.com/dart-lang/site-shared
 
 See [URLs](https://github.com/dart-lang/site-shared/blob/main/doc/writing-for-dart-and-flutter-websites.md#urls)
 
-## Code samples & excerpts
+## Code excerpts
+
+See [Code excerpts README](https://github.com/dart-lang/site-shared/blob/main/pkgs/excerpter/README.md)
+
+## Code samples
 
 See [Code](https://github.com/dart-lang/site-shared/blob/main/doc/writing-for-dart-and-flutter-websites.md#code)
 
