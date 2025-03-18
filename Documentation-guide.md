@@ -73,7 +73,5 @@ iOS content here.
 
 ```
 ```kotlin title="MainActivity.kt"
-code here
-```
 ```
 
