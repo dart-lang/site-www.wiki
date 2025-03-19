@@ -33,7 +33,7 @@ void main() {}
 </pre>
 
 Don't attempt to change the code sample directly in the markdown file. If you do, your PR will fail when you try and post it for review.
-To learn more about code excerpts see [Code excerpts README](https://github.com/dart-lang/site-shared/blob/main/pkgs/excerpter/README.md)
+To learn more about code excerpts see the [Code excerpts README](https://github.com/dart-lang/site-shared/blob/main/pkgs/excerpter/README.md).
 
 ## Code samples
 
