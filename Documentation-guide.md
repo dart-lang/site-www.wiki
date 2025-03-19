@@ -77,10 +77,10 @@ iOS content here.
 
 ## Display code results
 
-Code results should be styled with the `terminal` keyword.
+Code results should be styled with the `plaintext` keyword.
 
 <code>
-```console
+```plaintext
 i = 1, j = 1
 i = 1, j = 2
 i = 1, j = 3
