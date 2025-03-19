@@ -21,7 +21,7 @@ If you have joined the `dart-lang/site-www` core team, create a copy of the onbo
 
 **[Onboarding guide for dart-lang/site-www team members](https://docs.google.com/document/d/1P-DmSz9BSumsqtv7qyvi-YICh0I_MD4Q-V7467syD0I/edit?usp=sharing)**
 
-If you have any questions about this guide, ping [@lamek](https://github.com/lamek).
+If you have any questions about this guide, chat with [@lamek](https://github.com/lamek).
 
 ## Dart SDK release process
 
