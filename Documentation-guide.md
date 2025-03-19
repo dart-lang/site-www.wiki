@@ -39,19 +39,37 @@ See [Top matter (YAML)](https://github.com/dart-lang/site-shared/blob/main/doc/w
 
 ## Notes
 
+<pre>
+:::note
+Note text goes here.
+:::
+</pre>
+
 See [Asides (notes, tips, warnings, ...)](https://github.com/dart-lang/site-shared/blob/main/doc/writing-for-dart-and-flutter-websites.md#asides)
 
 ## Tips
+
+<pre>
+:::tip
+Tip text goes here.
+:::
+</pre>
 
 See [Asides (notes, tips, warnings, ...)](https://github.com/dart-lang/site-shared/blob/main/doc/writing-for-dart-and-flutter-websites.md#asides)
 
 ## Warnings
 
+<pre>
+:::warning
+Warning text goes here.
+:::
+</pre>
+
 See [Asides (notes, tips, warnings, ...)](https://github.com/dart-lang/site-shared/blob/main/doc/writing-for-dart-and-flutter-websites.md#asides)
 
 ## Tabs
 
-```
+<pre>
 {% tabs "device-type-tabs" %}
 
 {% tab "Android" %}
@@ -67,7 +85,7 @@ iOS content here.
 {% endtab %}
 
 {% endtabs %}
-```
+</pre>
 
 ## Display file name above code sample
 
