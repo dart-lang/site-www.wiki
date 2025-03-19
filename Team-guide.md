@@ -6,12 +6,13 @@ If you need someone on the Dart team to review your work, start with the core te
 
 | Writers | Specialty | Notes |
 |---|---|---|
-| [@antfitch](https://github.com/antfitch) | writing lead | If you've changed any content, add [@antfitch](https://github.com/antfitch) to your PRs as a reviewer.
+| [@antfitch](https://github.com/antfitch) | editor, content strategy | If you've changed any content, add [@antfitch](https://github.com/antfitch) to your PRs as a reviewer.
 | [@lamek](https://github.com/lamek) | getting started experience | Working with the team part-time to help us create a great getting started experience. If you have any wishes and dreams for newbie developer documentation, talk to [@lamek](https://github.com/lamek).
 
 | Engineers | Specialty | Notes |
 |---|---|---|
-| [@parlough](https://github.com/parlough) | technical lead | If you've changed or added content that needs to be reviewed for technical accuracy, add [@parlough](https://github.com/parlough) to your PR as a reviewer.
+| [@parlough](https://github.com/parlough) | technical evangelist | If you've changed or added content that needs to be reviewed for technical accuracy, add [@parlough](https://github.com/parlough) to your PR as a reviewer.
+| [@ericwindmill](https://github.com/ericwindmill) | getting started experience | Working with the team to code up a great getting started experience. If you have any wishes and dreams for newbie developer documentation, talk to [@ericwindmill](https://github.com/ericwindmill).
 | [@munificent](https://github.com/munificent) | effective dart lead | Add [@munificent](https://github.com/munificent) to any PRs that involve changes to Effective Dart.
 
 
