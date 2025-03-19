@@ -38,17 +38,11 @@ See [Markdown and HTML](https://github.com/dart-lang/site-shared/blob/main/doc/w
 <pre>
 ---
 title: Dart SDK Archive
-short-title: Archive # Optional
 description: Download a specific version of the Dart SDK.
-image: 'https://dart.dev/path/to/sharing/image.png' # Optional
-js: # Optional
-- url: /tools/sdk/archive/out/web/download_archive.dart.js
-  defer: true
-[...]
 ---
 </pre>
 
-See [Top matter (YAML)](https://github.com/dart-lang/site-shared/blob/main/doc/writing-for-dart-and-flutter-websites.md#top-matter-yaml)
+There are more fields that you can add. For details, see [Top matter (YAML)](https://github.com/dart-lang/site-shared/blob/main/doc/writing-for-dart-and-flutter-websites.md#top-matter-yaml)
 
 ## Notes
 
