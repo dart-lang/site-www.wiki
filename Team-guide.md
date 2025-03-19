@@ -13,7 +13,7 @@ If you need someone on the Dart team to review your work, start with the core te
 |---|---|---|
 | [@parlough](https://github.com/parlough) | technical evangelist | If you've changed or added content that needs to be reviewed for technical accuracy, add [@parlough](https://github.com/parlough) to your PR as a reviewer.
 | [@ericwindmill](https://github.com/ericwindmill) | getting started experience | Working with the team to code up a great getting started experience. If you have any wishes and dreams for newbie developer documentation, talk to [@ericwindmill](https://github.com/ericwindmill).
-| [@munificent](https://github.com/munificent) | effective dart lead | Add [@munificent](https://github.com/munificent) to any PRs that involve changes to Effective Dart.
+| [@munificent](https://github.com/munificent) | effective dart | Add [@munificent](https://github.com/munificent) to any PRs that involve changes to Effective Dart.
 
 
 ## Dart SDK release process
