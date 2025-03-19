@@ -12,7 +12,7 @@ If you need someone on the Dart team to review your work, start with the core te
 | Engineers | Specialty | Notes |
 |---|---|---|
 | [@parlough](https://github.com/parlough) | technical lead | If you've changed or added content that needs to be reviewed for technical accuracy, add [@parlough](https://github.com/parlough) to your PR as a reviewer.
-| [@munificent](https://github.com/munificent) | effective dart | Add [@munificent](https://github.com/munificent) to any PRs that involve changes to Effective Dart.
+| [@munificent](https://github.com/munificent) | effective dart lead | Add [@munificent](https://github.com/munificent) to any PRs that involve changes to Effective Dart.
 
 
 ## Dart SDK release process
