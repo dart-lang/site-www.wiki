@@ -75,3 +75,17 @@ iOS content here.
 ```kotlin title="MainActivity.kt"
 ```
 
+## Display code results
+
+Code results should be styled with the `terminal` keyword.
+
+<code>
+```terminal
+i = 1, j = 1
+i = 1, j = 2
+i = 1, j = 3
+i = 2, j = 1
+i = 2, j = 2
+outerLoop exited
+```
+</code>
