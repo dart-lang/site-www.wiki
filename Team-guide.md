@@ -1,5 +1,20 @@
 This is a guide for the Dart team members who are responsible for maintaining `dart-lang/site-www`.
 
+## The team
+
+If you need someone on the Dart team to review your work, start with the core team members of `dart-lang/site-www`:
+
+| Writers | Specialty | Notes |
+|---|---|---|
+| [@antfitch](https://github.com/antfitch) | writing lead | If you've changed any content, add [@antfitch](https://github.com/antfitch) to your PRs as a reviewer.
+| [@lamek](https://github.com/lamek) | getting started experience | Working with the team part-time to help us create a great getting started experience. If you have any wishes and dreams for newbie developer documentation, talk to [@lamek](https://github.com/lamek).
+
+| Engineers | Specialty | Notes |
+|---|---|---|
+| [@parlough](https://github.com/parlough) | technical lead | If you've changed or added content that needs to be reviewed for technical accuracy, add [@parlough](https://github.com/parlough) to your PR as a reviewer.
+| [@munificent](https://github.com/munificent) | effective dart | Add [@munificent](https://github.com/munificent) to any PRs that involve changes to Effective Dart.
+
+
 ## Dart SDK release process
 
 ### Make these updates
