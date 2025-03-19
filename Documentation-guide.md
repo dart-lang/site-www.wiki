@@ -79,7 +79,7 @@ iOS content here.
 
 Code results should be styled with the `plaintext` keyword.
 
-<code>
+<pre>
 ```plaintext
 i = 1, j = 1
 i = 1, j = 2
@@ -88,4 +88,4 @@ i = 2, j = 1
 i = 2, j = 2
 outerLoop exited
 ```
-</code>
+</pre>
