@@ -23,7 +23,17 @@ See [URLs](https://github.com/dart-lang/site-shared/blob/main/doc/writing-for-da
 
 ## Code excerpts
 
-See [Code excerpts README](https://github.com/dart-lang/site-shared/blob/main/pkgs/excerpter/README.md)
+Most code samples in the docs need to be generated from code excerpts. If you see a tag that looks like the following in the docs, the code sample is being generated from a code excerpt.
+
+<pre>
+<?code-excerpt "examples/main.dart (optional-region-name)" arg0="value0" ...?>
+```dart
+void main() {}
+```
+</pre>
+
+Don't attempt to change the code sample directly in the markdown file. If you do, your PR will fail when you try and post it for review.
+To learn more about code excerpts see [Code excerpts README](https://github.com/dart-lang/site-shared/blob/main/pkgs/excerpter/README.md)
 
 ## Code samples
 
