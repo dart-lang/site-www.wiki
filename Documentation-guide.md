@@ -71,9 +71,11 @@ iOS content here.
 
 ## Display file name above code sample
 
-```
+<pre>
 ```kotlin title="MainActivity.kt"
+put code here
 ```
+</pre>
 
 ## Display code results
 
