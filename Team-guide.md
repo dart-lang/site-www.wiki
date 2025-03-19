@@ -19,7 +19,7 @@ If you need someone on the Dart team to review your work, start with the core te
 
 If you have joined the `dart-lang/site-www` core team, create a copy of the onboarding guide and use it onboard with us!
 
-**[Dart dart-lang/site-www onboarding guide](https://docs.google.com/document/d/1P-DmSz9BSumsqtv7qyvi-YICh0I_MD4Q-V7467syD0I/edit?usp=sharing)**
+**[Onboarding guide for dart-lang/site-www team members](https://docs.google.com/document/d/1P-DmSz9BSumsqtv7qyvi-YICh0I_MD4Q-V7467syD0I/edit?usp=sharing)**
 
 If you have any questions about this guide, ping [@lamek](https://github.com/lamek).
 
