@@ -80,7 +80,7 @@ iOS content here.
 Code results should be styled with the `terminal` keyword.
 
 <code>
-```terminal
+```console
 i = 1, j = 1
 i = 1, j = 2
 i = 1, j = 3
