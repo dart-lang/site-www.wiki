@@ -21,7 +21,7 @@ See [Semantic line breaks (<=80 chars)](https://github.com/dart-lang/site-shared
 
 See [URLs](https://github.com/dart-lang/site-shared/blob/main/doc/writing-for-dart-and-flutter-websites.md#urls)
 
-## Code excerpts
+## Code samples
 
 Most code samples in the docs need to be generated from code excerpts. If you see a tag that looks like the following in the docs, the code sample is being generated from a code excerpt.
 
@@ -34,10 +34,6 @@ void main() {}
 
 Don't attempt to change the code sample directly in the markdown file. If you do, your PR will fail when you try and post it for review.
 To learn more about code excerpts see the [Code excerpts README](https://github.com/dart-lang/site-shared/blob/main/pkgs/excerpter/README.md).
-
-## Code samples
-
-See [Code](https://github.com/dart-lang/site-shared/blob/main/doc/writing-for-dart-and-flutter-websites.md#code)
 
 ## Markdown and HTML
 
