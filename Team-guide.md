@@ -15,6 +15,13 @@ If you need someone on the Dart team to review your work, start with the core te
 | [@ericwindmill](https://github.com/ericwindmill) | getting started experience | Working with the team to code up a great getting started experience. If you have any wishes and dreams for newbie developer documentation, talk to [@ericwindmill](https://github.com/ericwindmill).
 | [@munificent](https://github.com/munificent) | effective dart | Add [@munificent](https://github.com/munificent) to any PRs that involve changes to Effective Dart.
 
+## Onboarding
+
+If you have joined the `dart-lang/site-www` core team, create a copy of this guide and use it onboard with us!
+
+[Dart `dart-lang/site-www` onboarding guide](https://docs.google.com/document/d/1P-DmSz9BSumsqtv7qyvi-YICh0I_MD4Q-V7467syD0I/edit?usp=sharing)
+
+If you have any questions about this guide, ping [@lamek](https://github.com/lamek).
 
 ## Dart SDK release process
 
