@@ -26,7 +26,7 @@ See [URLs](https://github.com/dart-lang/site-shared/blob/main/doc/writing-for-da
 Most code samples in the docs need to be generated from code excerpts. If you see a tag that looks like the following in the docs, the code sample is being generated from a code excerpt.
 
 <pre>
-<code><?code-excerpt "examples/main.dart (optional-region-name)" arg0="value0" ...?></code>
+&#60;?code-excerpt "examples/main.dart (optional-region-name)" arg0="value0" ...?&#62;
 ```dart
 void main() {}
 ```
