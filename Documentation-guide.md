@@ -40,6 +40,7 @@ See [Markdown and HTML](https://github.com/dart-lang/site-shared/blob/main/doc/w
 title: Dart SDK Archive
 short-title: Archive # Optional
 description: Download a specific version of the Dart SDK.
+image: 'https://dart.dev/path/to/sharing/image.png' # Optional
 js: # Optional
 - url: /tools/sdk/archive/out/web/download_archive.dart.js
   defer: true
