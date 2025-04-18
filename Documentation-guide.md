@@ -21,6 +21,14 @@ See [Semantic line breaks (<=80 chars)](https://github.com/dart-lang/site-shared
 
 See [URLs](https://github.com/dart-lang/site-shared/blob/main/doc/writing-for-dart-and-flutter-websites.md#urls)
 
+## Anchors
+
+If you need to add an anchor to a page, but not attach it to a heading use this format: 
+
+```
+<a id="control-flow-operators" aria-hidden="true"></a>
+```
+
 ## Code samples
 
 Most code samples in the docs need to be generated from code excerpts. If you see a tag that looks like the following in the docs, the code sample is being generated from a code excerpt.
