@@ -29,20 +29,6 @@ If you need to add an anchor to a page, but not attach it to a heading use this 
 <a id="control-flow-operators" aria-hidden="true"></a>
 ```
 
-## Code samples
-
-Most code samples in the docs need to be generated from code excerpts. If you see a tag that looks like the following in the docs, the code sample is being generated from a code excerpt.
-
-<pre>
-&#60;?code-excerpt "examples/main.dart (optional-region-name)" arg0="value0" ...?&#62;
-```dart
-void main() {}
-```
-</pre>
-
-Don't attempt to change the code sample directly in the markdown file. If you do, your PR will fail when you try and post it for review.
-To learn more about code excerpts see the [Code excerpts README](https://github.com/dart-lang/site-shared/blob/main/pkgs/excerpter/README.md).
-
 ## Markdown and HTML
 
 See [Markdown and HTML](https://github.com/dart-lang/site-shared/blob/main/doc/writing-for-dart-and-flutter-websites.md#markdown-and-html)
@@ -107,6 +93,20 @@ iOS content here.
 
 {% endtabs %}
 </pre>
+
+## Code samples
+
+Most code samples in the docs need to be generated from code excerpts. If you see a tag that looks like the following in the docs, the code sample is being generated from a code excerpt.
+
+<pre>
+&#60;?code-excerpt "examples/main.dart (optional-region-name)" arg0="value0" ...?&#62;
+```dart
+void main() {}
+```
+</pre>
+
+Don't attempt to change the code sample directly in the markdown file. If you do, your PR will fail when you try and post it for review.
+To learn more about code excerpts see the [Code excerpts README](https://github.com/dart-lang/site-shared/blob/main/pkgs/excerpter/README.md).
 
 ## Code sample: display file name above code sample
 
