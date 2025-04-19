@@ -108,7 +108,7 @@ void main() {}
 Don't attempt to change the code sample directly in the markdown file. If you do, your PR will fail when you try and post it for review.
 To learn more about code excerpts see the [Code excerpts README](https://github.com/dart-lang/site-shared/blob/main/pkgs/excerpter/README.md).
 
-## Code sample: display file name above code sample
+### Display file name above code sample
 
 <pre>
 ```kotlin title="MainActivity.kt"
@@ -116,7 +116,7 @@ put code here
 ```
 </pre>
 
-## Code sample: display results
+### Display results
 
 Code results should be styled with the `plaintext` keyword.
 
@@ -131,7 +131,7 @@ outerLoop exited
 ```
 </pre>
 
-## Code sample: sample produces error
+### Show that sample produces error
 
 <pre>
 ```dart tag=fails-sa
