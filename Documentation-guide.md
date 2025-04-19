@@ -108,7 +108,7 @@ iOS content here.
 {% endtabs %}
 </pre>
 
-## Display file name above code sample
+## Code sample: display file name above code sample
 
 <pre>
 ```kotlin title="MainActivity.kt"
@@ -116,7 +116,7 @@ put code here
 ```
 </pre>
 
-## Display code results
+## Code sample: display results
 
 Code results should be styled with the `plaintext` keyword.
 
@@ -128,5 +128,13 @@ i = 1, j = 3
 i = 2, j = 1
 i = 2, j = 2
 outerLoop exited
+```
+</pre>
+
+## Code sample: sample produces error
+
+<pre>
+```dart tag=fails-sa
+// put failing code here
 ```
 </pre>
