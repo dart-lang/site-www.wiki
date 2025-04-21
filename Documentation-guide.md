@@ -138,3 +138,7 @@ outerLoop exited
 // put failing code here
 ```
 </pre>
+
+### Suppress analysis warnings
+
+If you are using code excerpts to generate code samples and you want to suppress an intended error or warning, you can add a comment in your code excerpt for this. To learn more, see https://dart.dev/tools/analysis
