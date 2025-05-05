@@ -1,6 +1,6 @@
 Words to use or avoid when writing Dart documentation.
 
-## non-null value (x)
+## non-null value (✗)
 
 Don't use this. Instead, use 'not-null value'.
 
