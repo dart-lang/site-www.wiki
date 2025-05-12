@@ -155,4 +155,11 @@ To run tests against the beta branch of Dart, use the following command to switc
 flutter channel beta && flutter upgrade
 ```
 
+## Test against stable branch
+
+To run tests against the stable branch of Dart, use the following command to switch to the stable branch:
+
+```console
+flutter channel stable && flutter upgrade
+```
 
