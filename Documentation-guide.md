@@ -146,3 +146,13 @@ If you are using code excerpts to generate code samples and you want to suppress
 ### Update Dart version for excerpts
 
 Look at this PR: https://github.com/dart-lang/site-www/pull/6576
+
+## Test against beta branch
+
+To run tests against the beta branch of Dart, use the following command to switch to the beta branch:
+
+```console
+flutter channel beta && flutter upgrade
+```
+
+
