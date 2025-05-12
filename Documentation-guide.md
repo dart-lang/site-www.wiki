@@ -147,7 +147,7 @@ If you are using code excerpts to generate code samples and you want to suppress
 
 Look at this PR: https://github.com/dart-lang/site-www/pull/6576
 
-## Test against beta branch
+### Test against beta branch
 
 To run tests against the beta branch of Dart, use the following command to switch to the beta branch:
 
@@ -155,7 +155,7 @@ To run tests against the beta branch of Dart, use the following command to switc
 flutter channel beta && flutter upgrade
 ```
 
-## Test against stable branch
+### Test against stable branch
 
 To run tests against the stable branch of Dart, use the following command to switch to the stable branch:
 
