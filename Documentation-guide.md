@@ -19,7 +19,13 @@ See [Semantic line breaks (<=80 chars)](https://github.com/dart-lang/site-shared
 
 ## Images
 
-See [Images](https://github.com/dart-lang/site-shared/blob/main/doc/images.md)
+The default way to add an image is to use an image tag. For example:
+
+<pre>
+![Project configurations](/assets/images/docs/development/platform-integration/app-extensions/configs.png)
+</pre>
+
+For additional ways to serve images, see [Images](https://github.com/dart-lang/site-shared/blob/main/doc/images.md)
 
 ## Links
 
