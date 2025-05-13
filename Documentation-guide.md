@@ -17,6 +17,10 @@ You can use the following variables in the Dart documentation.
 
 See [Semantic line breaks (<=80 chars)](https://github.com/dart-lang/site-shared/blob/main/doc/writing-for-dart-and-flutter-websites.md#semantic-line-breaks).
 
+## Images
+
+See [Images](https://github.com/dart-lang/site-shared/blob/main/doc/images.md)
+
 ## Links
 
 See [URLs](https://github.com/dart-lang/site-shared/blob/main/doc/writing-for-dart-and-flutter-websites.md#urls)
