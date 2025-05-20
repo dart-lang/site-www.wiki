@@ -173,11 +173,11 @@ To run tests against the stable branch of Dart, use the following command to swi
 flutter channel stable && flutter upgrade
 ```
 
-### Generated content
+## Generated content
 
 Some parts of the documentation are created in source files elsewhere and need to be generated for the Dart documentation.
 
-#### Lints
+### Lints
 
 Update the linter rules here: https://dart.dev/tools/linter-rules
 
@@ -185,7 +185,7 @@ Update the linter rules here: https://dart.dev/tools/linter-rules
 ./dash_site generate-lints
 ```
 
-#### Diagnostics
+### Diagnostics
 
 Update diagnostic messages here: https://dart.dev/tools/diagnostics
 
