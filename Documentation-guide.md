@@ -199,8 +199,8 @@ Terms and definitions should follow this formatting style:
 
 ```
 Term a
-: definition a
+: Definition a.
 
 Term b
-: definition b
+: Definition b.
 ```
