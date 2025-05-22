@@ -41,7 +41,7 @@ If you have any questions about this guide, chat with [@lamek](https://github.co
   For an example, see [PR 6608](https://github.com/dart-lang/site-www/pull/6608).
 
 * Update the [dignostics](#update-diagnostics).
-  For an example, see [PR 6608](https://github.com/dart-lang/site-www/pull/6601).
+  For an example, see [PR 6601](https://github.com/dart-lang/site-www/pull/6601).
 
 * Add a banner to point to the release announcement.
   For an example, see [PR #1234](https://github.com/dart-lang/site-www/pull/1234).
