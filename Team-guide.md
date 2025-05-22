@@ -27,20 +27,33 @@ If you have any questions about this guide, chat with [@lamek](https://github.co
 
 ### Make these updates
 
+* Update the [What's new](https://dart.dev/guides/whats-new) page.
+
+* Update the [Language evolution](https://dart.dev/guides/language/evolution) page.
+
+* Update the Dart version number in the `pubspec.yaml` files.
+  For an example, see [PR 6609](https://github.com/dart-lang/site-www/pull/6609/files)
+
+* Add a banner to point to the release announcement.
+  For an example, see [PR #1234](https://github.com/dart-lang/site-www/pull/1234).
+
+* If necessary, update the min SDK in examples' pubspec.yaml files.
+
+* Update the [Wikipedia page](update-wikipedia) to display the new release number.
+
 * If doc changes have occurred, update text and examples to reflect the new release.
-* Once the stable build is uploaded, 
+
+The following steps seem to be obsolete or have changed:
+
+* [seems obsolete] Once the stable build is uploaded, 
   update the checksum values in the Dockerfile following the
   [Dart SDK and Node PPA Checksum values instructions](https://github.com/dart-lang/site-www#dart-sdk-and-node-ppa-checksum-values).
-* Update the [What's new](https://dart.dev/guides/whats-new) and [Language evolution](https://dart.dev/guides/language/evolution) pages
-* Update the SDK version in [src/_data/pkg-vers.json](https://github.com/dart-lang/site-www/blob/master/src/_data/pkg-vers.json).
+
+* [seems obsolete] Update the SDK version in [src/_data/pkg-vers.json](https://github.com/dart-lang/site-www/blob/master/src/_data/pkg-vers.json).
   The SDK version is visible in https://dart.dev/tools/sdk and used in links to API docs
   (via `{{site.data.pkg-vers.SDK.channel}}`.
   For an example,
   see [PR #2462](https://github.com/dart-lang/site-www/pull/2462).
-* Add a banner to point to the release announcement.
-  For an example of adding the banner, see [PR #1234](https://github.com/dart-lang/site-www/pull/1234).
-* If necessary, update the min SDK in examples' pubspec.yaml files.
-* Update the Wikipedia page to [display the new release number](update-wikipedia).
 
 ### Don't make these updates
 
