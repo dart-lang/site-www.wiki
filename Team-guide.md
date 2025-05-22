@@ -37,6 +37,9 @@ If you have any questions about this guide, chat with [@lamek](https://github.co
 * Update the Dart version number in the `pubspec.yaml` files.
   For an example, see [PR 6609](https://github.com/dart-lang/site-www/pull/6609/files).
 
+* Update the [lints](#update-lints).
+  For an example, see [PR 6608](https://github.com/dart-lang/site-www/pull/6608).
+
 * Add a banner to point to the release announcement.
   For an example, see [PR #1234](https://github.com/dart-lang/site-www/pull/1234).
 
@@ -61,6 +64,15 @@ The following steps seem to be obsolete or have changed:
 * The SDK version used by repo tools.
   This is controlled by the topmost `pubspec.yaml`. Unless you're updating the tools,
   there's no need to update this.
+
+### Update lints
+
+Update the lints using the following commands:
+  
+  ```
+  $ ./dash_site generate-lints
+  $ ./dash_site generate-diagnostics
+  ```
 
 ### Test a proposed SDK release
 
