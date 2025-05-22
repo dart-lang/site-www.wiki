@@ -192,3 +192,15 @@ Update diagnostic messages here: https://dart.dev/tools/diagnostics
 ```console
 ./dash_site generate-diagnostics
 ```
+
+## Terms and definitions
+
+Terms and definitions should follow this formatting style:
+
+```
+Term a
+: definition a
+
+Term b
+: definition b
+```
