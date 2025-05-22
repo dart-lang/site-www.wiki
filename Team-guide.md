@@ -44,8 +44,6 @@ If you have any questions about this guide, chat with [@lamek](https://github.co
 
 * If doc changes have occurred, update text and examples to reflect the new release.
 
-* If necessary, update the min SDK in examples' pubspec.yaml files.
-
 The following steps seem to be obsolete or have changed:
 
 * [seems obsolete] Once the stable build is uploaded, 
