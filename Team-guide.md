@@ -40,11 +40,11 @@ If you have any questions about this guide, chat with [@lamek](https://github.co
 * Add a banner to point to the release announcement.
   For an example, see [PR #1234](https://github.com/dart-lang/site-www/pull/1234).
 
-* If necessary, update the min SDK in examples' pubspec.yaml files.
-
 * Update the [Wikipedia page](update-wikipedia) to display the new release number.
 
 * If doc changes have occurred, update text and examples to reflect the new release.
+
+* If necessary, update the min SDK in examples' pubspec.yaml files.
 
 The following steps seem to be obsolete or have changed:
 
