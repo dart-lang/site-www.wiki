@@ -31,8 +31,11 @@ If you have any questions about this guide, chat with [@lamek](https://github.co
 
 * Update the [Language evolution](https://dart.dev/guides/language/evolution) page.
 
+* Update the [Breaking changes]() page.
+  For an example, see [PR 6605](https://github.com/dart-lang/site-www/pull/6605).
+
 * Update the Dart version number in the `pubspec.yaml` files.
-  For an example, see [PR 6609](https://github.com/dart-lang/site-www/pull/6609/files)
+  For an example, see [PR 6609](https://github.com/dart-lang/site-www/pull/6609/files).
 
 * Add a banner to point to the release announcement.
   For an example, see [PR #1234](https://github.com/dart-lang/site-www/pull/1234).
