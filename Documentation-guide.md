@@ -127,6 +127,19 @@ put code here
 ```
 </pre>
 
+### Highlight a line in the code sample
+
+<pre>
+```yaml highlightLines=5
+dependencies:
+  kittens:
+    git:
+      url: git@github.com:munificent/kittens.git
+      tag_pattern: v{{version}} # Find version-tag prefixed by 'v'.
+    version: ^2.0.1
+```
+</pre>
+
 ### Display results
 
 Code results should be styled with the `plaintext` keyword.
