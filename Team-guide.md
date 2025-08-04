@@ -27,6 +27,8 @@ If you have any questions about this guide, chat with [@lamek](https://github.co
 
 ### Make these updates
 
+* Update the [Dart blog](https://medium.com/dartlang).
+
 * Update the [What's new](https://dart.dev/guides/whats-new) page.
 
 * Update the [Language evolution](https://dart.dev/guides/language/evolution) page.
@@ -67,6 +69,10 @@ The following steps seem to be obsolete or have changed:
 * The SDK version used by repo tools.
   This is controlled by the topmost `pubspec.yaml`. Unless you're updating the tools,
   there's no need to update this.
+
+### Update Dart blog
+
+* Review the Dart SDK [CHANGELOG](https://github.com/dart-lang/sdk/blob/main/CHANGELOG.md). 
 
 ### Update lints
 
