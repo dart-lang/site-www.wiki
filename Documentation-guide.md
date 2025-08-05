@@ -43,12 +43,20 @@ If you need to add an anchor to a page, but not attach it to a heading use this 
 
 ## Headings
 
+### Use a static link
+
+Everytime you change a heading, the link for that heading changes. This means that you need to go through all of the Dart docs and update the links to point to the renamed section and also add a redirect to the new link. To avoid this, you can add a static link to a heading that never changes:
+
+```plaintext
+## How to complete a long task {: #long-task }
+```
+
 ### Hide from TOC
 
 To hide a heading from the TOC, use this format:
 
 ```plaintext
-## My heading {:.no_toc}
+## My heading {: .no_toc}
 ```
 
 ## Markdown and HTML
