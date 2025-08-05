@@ -41,6 +41,16 @@ If you need to add an anchor to a page, but not attach it to a heading use this 
 <a id="control-flow-operators" aria-hidden="true"></a>
 ```
 
+## Headings
+
+### Hide from TOC
+
+To hide a heading from the TOC, use this format:
+
+```plaintext
+## My heading {:.no_toc}
+```
+
 ## Markdown and HTML
 
 See [Markdown and HTML](https://github.com/dart-lang/site-shared/blob/main/doc/writing-for-dart-and-flutter-websites.md#markdown-and-html)
