@@ -227,7 +227,7 @@ Update diagnostic messages here: https://dart.dev/tools/diagnostics
 ```
 ### macOS versions 
 
-The macOS versions listed on the [Get the Dart SDK page](https://dart.dev/get-dart) are sourced from the [macOS json](https://github.com/dart-lang/site-www/blob/main/src/_data/macos.json) file. To add a new macOS version or update an existing one, you must modify this file. When adding a new macOS version, create an entry on the top of the json list.  
+The macOS versions listed on the [Get the Dart SDK page](https://dart.dev/get-dart) are sourced from the [macOS json](https://github.com/dart-lang/site-www/blob/main/src/data/macos.json) file. To add a new macOS version or update an existing one, you must modify this file. When adding a new macOS version, create an entry on the top of the json list.  
 
 ## Terms and definitions
 
