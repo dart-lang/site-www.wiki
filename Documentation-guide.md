@@ -23,9 +23,9 @@ See [Semantic line breaks (<=80 chars)](https://github.com/dart-lang/site-shared
 
 The default way to add an image is to use an image tag. For example:
 
-<pre>
+```markdown
 ![Project configurations](/assets/images/docs/development/platform-integration/app-extensions/configs.png)
-</pre>
+```
 
 For additional ways to serve images, see [Images](https://github.com/dart-lang/site-shared/blob/main/doc/images.md)
 
@@ -37,7 +37,7 @@ See [URLs](https://github.com/dart-lang/site-shared/blob/main/doc/writing-for-da
 
 If you need to add an anchor to a page, but not attach it to a heading use this format: 
 
-```
+```html
 <a id="control-flow-operators" aria-hidden="true"></a>
 ```
 
@@ -45,9 +45,9 @@ If you need to add an anchor to a page, but not attach it to a heading use this 
 
 ### Use a static link
 
-Everytime you change a heading, the link for that heading changes. This means that you need to go through all of the Dart docs and update the links to point to the renamed section and also add a redirect to the new link. To avoid this, you can add a static link to a heading that never changes:
+Every time you change a heading, the link for that heading changes. This means that you need to go through all of the Dart docs and update the links to point to the renamed section and also add a redirect to the new link. To avoid this, you can add a static link to a heading that never changes:
 
-```plaintext
+```markdown
 ## How to complete a long task {: #long-task }
 ```
 
@@ -55,7 +55,7 @@ Everytime you change a heading, the link for that heading changes. This means th
 
 To hide a heading from the TOC, use this format:
 
-```plaintext
+```markdown
 ## My heading {: .no_toc}
 ```
 
@@ -65,48 +65,48 @@ See [Markdown and HTML](https://github.com/dart-lang/site-shared/blob/main/doc/w
 
 ## Page metadata
 
-<pre>
+```markdown
 ---
 title: Dart SDK Archive
 description: Download a specific version of the Dart SDK.
 ---
-</pre>
+```
 
 There are more fields that you can add. For details, see [Top matter (YAML)](https://github.com/dart-lang/site-shared/blob/main/doc/writing-for-dart-and-flutter-websites.md#top-matter-yaml)
 
 ## Notes
 
-<pre>
+```markdown
 :::note
 Note text goes here.
 :::
-</pre>
+```
 
 See [Asides (notes, tips, warnings, ...)](https://github.com/dart-lang/site-shared/blob/main/doc/writing-for-dart-and-flutter-websites.md#asides)
 
 ## Tips
 
-<pre>
+```markdown
 :::tip
 Tip text goes here.
 :::
-</pre>
+```
 
 See [Asides (notes, tips, warnings, ...)](https://github.com/dart-lang/site-shared/blob/main/doc/writing-for-dart-and-flutter-websites.md#asides)
 
 ## Warnings
 
-<pre>
+```markdown
 :::warning
 Warning text goes here.
 :::
-</pre>
+```
 
 See [Asides (notes, tips, warnings, ...)](https://github.com/dart-lang/site-shared/blob/main/doc/writing-for-dart-and-flutter-websites.md#asides)
 
 ## Tabs
 
-<pre>
+```markdown
 {% tabs "device-type-tabs" %}
 
 {% tab "Android" %}
@@ -122,33 +122,33 @@ iOS content here.
 {% endtab %}
 
 {% endtabs %}
-</pre>
+```
 
 ## Code samples
 
 Most code samples in the docs need to be generated from code excerpts. If you see a tag that looks like the following in the docs, the code sample is being generated from a code excerpt.
 
-<pre>
-&#60;?code-excerpt "examples/main.dart (optional-region-name)" arg0="value0" ...?&#62;
+````markdown
+<?code-excerpt "examples/main.dart (optional-region-name)" arg0="value0" ...?>
 ```dart
 void main() {}
 ```
-</pre>
+````
 
 Don't attempt to change the code sample directly in the markdown file. If you do, your PR will fail when you try and post it for review.
 To learn more about code excerpts see the [Code excerpts README](https://github.com/dart-lang/site-shared/blob/main/pkgs/excerpter/README.md).
 
 ### Display file name above code sample
 
-<pre>
+````markdown
 ```kotlin title="MainActivity.kt"
 put code here
 ```
-</pre>
+````
 
 ### Highlight a line in the code sample
 
-<pre>
+````markdown
 ```yaml highlightLines=5
 dependencies:
   kittens:
@@ -157,13 +157,13 @@ dependencies:
       tag_pattern: v{{version}} # Find version-tag prefixed by 'v'.
     version: ^2.0.1
 ```
-</pre>
+````
 
 ### Display results
 
 Code results should be styled with the `plaintext` keyword.
 
-<pre>
+````markdown
 ```plaintext
 i = 1, j = 1
 i = 1, j = 2
@@ -172,15 +172,15 @@ i = 2, j = 1
 i = 2, j = 2
 outerLoop exited
 ```
-</pre>
+````
 
 ### Show that sample produces error
 
-<pre>
+````markdown
 ```dart tag=fails-sa
 // put failing code here
 ```
-</pre>
+````
 
 ### Suppress analysis warnings
 
@@ -215,7 +215,7 @@ Some parts of the documentation are created in source files elsewhere and need t
 Update the linter rules here: https://dart.dev/tools/linter-rules
 
 ```console
-./dash_site generate-lints
+dart run dash_site generate-lints
 ```
 
 ### Diagnostics
@@ -223,8 +223,9 @@ Update the linter rules here: https://dart.dev/tools/linter-rules
 Update diagnostic messages here: https://dart.dev/tools/diagnostics
 
 ```console
-./dash_site generate-diagnostics
+dart run dash_site generate-diagnostics
 ```
+
 ### macOS versions 
 
 The macOS versions listed on the [Get the Dart SDK page](https://dart.dev/get-dart) are sourced from the [macOS json](https://github.com/dart-lang/site-www/blob/main/src/data/macos.json) file. To add a new macOS version or update an existing one, you must modify this file. When adding a new macOS version, create an entry on the top of the json list.  
@@ -233,7 +234,7 @@ The macOS versions listed on the [Get the Dart SDK page](https://dart.dev/get-da
 
 Terms and definitions should follow this formatting style:
 
-```
+```markdown
 Term a
 : Definition a.
 
