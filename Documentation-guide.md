@@ -228,7 +228,11 @@ dart run dash_site generate-diagnostics
 
 ### macOS versions 
 
-The macOS versions listed on the [Get the Dart SDK page](https://dart.dev/get-dart) are sourced from the [macOS json](https://github.com/dart-lang/site-www/blob/main/src/data/macos.json) file. To add a new macOS version or update an existing one, you must modify this file. When adding a new macOS version, create an entry on the top of the json list.  
+The macOS versions listed on the [Get the Dart SDK page](https://dart.dev/get-dart) are sourced from the [macOS json](https://github.com/dart-lang/site-www/blob/main/src/data/macos.json) file. To add a new macOS version or update an existing one, you must modify this file. When adding a new macOS version, create an entry on the top of the json list. 
+
+### Diagnostic messages
+
+A technical writer should review diagnostic messages that go into the Dart or Dart package codebase. Messages are usually stored in `messages.yaml` files. 
 
 ## Terms and definitions
 
