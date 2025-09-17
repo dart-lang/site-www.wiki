@@ -126,7 +126,7 @@ iOS content here.
 
 ## Code samples
 
-Most code samples in the docs need to be generated from code excerpts. If you see a tag that looks like the following in the docs, the code sample is being generated from a code excerpt.
+Most code samples in the docs need to be generated from code excerpts. If you see a tag that looks like the following in the docs, the code sample is being generated from a code excerpt:
 
 ````markdown
 <?code-excerpt "examples/main.dart (optional-region-name)" arg0="value0" ...?>
@@ -135,8 +135,24 @@ void main() {}
 ```
 ````
 
-Don't attempt to change the code sample directly in the markdown file. If you do, your PR will fail when you try and post it for review.
-To learn more about code excerpts see the [Code excerpts README](https://github.com/dart-lang/site-shared/blob/main/pkgs/excerpter/README.md).
+Don't attempt to change the code sample directly in the Markdown file. If you do, your PR will fail when you try and post it for review.
+
+### To include dynamic code samples in your documentation:
+1. Create a source file (or use an existing one) for your code sample. 
+2. Define the excerpt region. For detailed instructions, see [Defining excerpt regions](https://github.com/dart-lang/site-shared/blob/main/pkgs/excerpter/README.md#defining-excerpt-regions).
+3. Use injection instructions to inject the code sample from a source file into your desired Markdown file. See [Inject instructions](https://github.com/dart-lang/site-shared/blob/main/pkgs/excerpter/README.md#injecting-excerpts).
+4. Immediately after the injection instructions, you must denote an empty Markdown code block with the language of the code sample. 
+````markdown
+
+```dart
+
+```
+````
+5. Run the `refresh-excerpts` command in your terminal. 
+```bash 
+dart run dash_site refresh-excerpts
+```
+You must run this same command any time you make **updates to your source code sample** to ensure your documentation remains current.
 
 ### Display file name above code sample
 
