@@ -162,10 +162,17 @@ put code here
 ```
 ````
 
-### Highlight a line in the code sample
+### Highlight code lines
+
+To highlight specific lines in a code sample:
+
+1. On the same line as the opening backticks for the code block, insert the argument `highlightLines=`.
+2. Count the line numbers within the code block itself, not based on the surrounding file.
+3. List the line numbers you want to highlight, separated by commas. Use a hyphen (-) to indicate a line range. Do not include spaces between commas or hyphens.
+
 
 ````markdown
-```yaml highlightLines=5
+```yaml highlightLines=1,4-5
 dependencies:
   kittens:
     git:
