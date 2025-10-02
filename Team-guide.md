@@ -52,17 +52,8 @@ If you have any questions about this guide, chat with [@lamek](https://github.co
 
 * If doc changes have occurred, update text and examples to reflect the new release.
 
-The following steps seem to be obsolete or have changed:
-
-* [seems obsolete] Once the stable build is uploaded, 
-  update the checksum values in the Dockerfile following the
-  [Dart SDK and Node PPA Checksum values instructions](https://github.com/dart-lang/site-www#dart-sdk-and-node-ppa-checksum-values).
-
-* [seems obsolete] Update the SDK version in [src/_data/pkg-vers.json](https://github.com/dart-lang/site-www/blob/master/src/_data/pkg-vers.json).
-  The SDK version is visible in https://dart.dev/tools/sdk and used in links to API docs
-  (via `{{site.data.pkg-vers.SDK.channel}}`.
-  For an example,
-  see [PR #2462](https://github.com/dart-lang/site-www/pull/2462).
+* Update the documented `sdkVersion` in [`src/data/site.yaml`](https://github.com/dart-lang/site-www/blob/7228a8c6709b27d772d65acc21a5223c3d756435/src/data/site.yaml#L44).
+  This version is used to indicate the latest stable version of Dart that the site documents.
 
 ### Don't make these updates
 
