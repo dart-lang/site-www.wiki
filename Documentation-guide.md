@@ -282,3 +282,66 @@ Term b
 ```
 
 Example: https://dart.dev/tools/dart-compile#prod-compile-options
+
+## Feature availability
+
+While we encourage Dart developers to develop with the latest `beta` or `stable` releases of the SDK, not all developers are able to right away. To avoid confusion for them and LLMs, it's important to clarify the ability and status of features we document.
+
+### Released features
+
+For new features or changes that are released to the beta or stable channel without a flag, consider adding a version note with the required version.
+
+#### Language-versioned changes
+
+For language or tooling features that are language versioned, cross-link to the [language version][] docs and indicate the language version required for the new feature or change.
+
+```markdown
+:::version-note
+Using digit separators requires a [language version][] of at least 3.6.
+:::
+
+[language version]: /resources/language/evolution#language-versioning
+```
+
+Language versions notes can be removed once the previous language version is no longer supported by the latest stable SDK. So for now, language version notes from 2.13 or later are kept, as the latest SDK (as of 2025-10-12) still supports language versions of 2.12 or later.
+
+[language version]: https://dart.dev/to/language-version
+
+#### SDK changes
+
+For SDK and core library features or changes that aren't language versioned, clarify the Dart SDK version support was added in.
+
+```markdown
+:::version-note
+Support for `dart install` was introduced in Dart 3.10.
+:::
+```
+
+When to remove these notes can vary more compared to language versioned notes. The safe choice is when the Dart SDK's major version is increased, for example from 3 to 4. Otherwise, we tend to wait at least 4 stable releases (usually 1 year) before removing the note, unless it's likely developers might still benefit from the note. For example, notes about Dart's old separate CLI tools (such as `dartfmt` versus `dart format` now) were kept for over 2 years as the old command was commonly used and found across the internet.
+
+### Experimental and preview features
+
+To prevent confusing or misleading developers when reading about or trying an experimental feature, it's important to clarify the experimental nature of a feature.
+
+If a feature is available on the beta channel and no longer under a flag, consider instead documenting it the same way as a [released feature](#released-future) as we encourage usage of the beta channel. It also makes updates to the docs no longer required once the next stable release is made.
+
+If a feature is still experimental, such as only available on the dev channel, behind a flag, or expected to change heavily, add a warning note with additional context before the content.
+
+```markdown
+:::experimental
+Support for build hooks is experimental and
+can only be used on the `main` channel.
+:::
+```
+
+```markdown
+:::experimental
+Support for private, named initializing parameters is in **progress** and
+can be tried on the `main` channel with
+the `private-named-parameters` [experiment flag enabled][experiment].
+:::
+
+[experiment]: /tools/experiment-flags
+```
+
+As part of each release, each feature marked as experimental should be reviewed for accuracy, either being updated for the current state, transitioned to a [released feature note](#released-future), or being completely removed if the experiment has ended.
