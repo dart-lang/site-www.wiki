@@ -74,15 +74,13 @@ description: Download a specific version of the Dart SDK.
 
 There are more fields that you can add. For details, see [Top matter (YAML)](https://github.com/dart-lang/site-shared/blob/main/doc/writing-for-dart-and-flutter-websites.md#top-matter-yaml)
 
-## Notes
+## Asides and notes
 
 ```markdown
 :::note
 Note text goes here.
 :::
 ```
-
-See [Asides (notes, tips, warnings, ...)](https://github.com/dart-lang/site-shared/blob/main/doc/writing-for-dart-and-flutter-websites.md#asides)
 
 ## Tips
 
@@ -101,8 +99,6 @@ See [Asides (notes, tips, warnings, ...)](https://github.com/dart-lang/site-shar
 Warning text goes here.
 :::
 ```
-
-See [Asides (notes, tips, warnings, ...)](https://github.com/dart-lang/site-shared/blob/main/doc/writing-for-dart-and-flutter-websites.md#asides)
 
 ## Tabs
 
