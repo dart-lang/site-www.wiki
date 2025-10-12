@@ -107,21 +107,25 @@ See [Asides (notes, tips, warnings, ...)](https://github.com/dart-lang/site-shar
 ## Tabs
 
 ```markdown
-{% tabs "device-type-tabs" %}
+<Tabs key="dev-os" wrapped="true">
+</Tabs>
 
-{% tab "Android" %}
+<Tab name="Windows">
 
-Android content here.
+Windows content here.
 
-{% endtab %}
+</Tab>
+<Tab name="macOS">
 
-{% tab "iOS" %}
+macOS content here.
 
-iOS content here.
+</Tab>
+<Tab name="Linux">
 
-{% endtab %}
+Linux content here.
 
-{% endtabs %}
+</Tab>
+</Tabs>
 ```
 
 ## Code samples
