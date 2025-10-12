@@ -113,7 +113,6 @@ Note text goes here.
 
 ```markdown
 <Tabs key="dev-os" wrapped="true">
-</Tabs>
 
 <Tab name="Windows">
 
