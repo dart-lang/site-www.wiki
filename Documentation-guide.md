@@ -74,7 +74,9 @@ description: Download a specific version of the Dart SDK.
 
 There are more fields that you can add. For details, see [Top matter (YAML)](https://github.com/dart-lang/site-shared/blob/main/doc/writing-for-dart-and-flutter-websites.md#top-matter-yaml)
 
-## Asides and notes
+## Asides and other notes
+
+Asides (sometimes known as alerts or callouts) can be added by wrapping a block of content in an open and closing triple colon (`:::`). The opening colons must be followed with the type of aside.
 
 ```markdown
 :::note
@@ -82,21 +84,28 @@ Note text goes here.
 :::
 ```
 
-## Tips
+### Types of asides
+
+The following aside types are supported:
+
+| ID | Color | Default title | Icon |
+| -- | -- | -- | -- |
+| `note` | Blue | Note | Info |
+| `important` | Purple | Important | Exclamation | 
+| `warning` | Orange | Warning | Warning sign |
+| `tip` | Green | Tip | Lightbulb |
+| `recommend` | Green | Recommended | Lightning bolt |
+| `flutter-note` | Blue | Flutter note | Flutter logo |
+| `version-note` | Blue | Version note | Git-like merge logo |
+| `secondary` | Grey | -- | -- |
+
+### Custom aside title
+
+A custom title can optionally be specified after the type of aside. For example, "What's the point?" in the following aside:
 
 ```markdown
-:::tip
-Tip text goes here.
-:::
-```
-
-See [Asides (notes, tips, warnings, ...)](https://github.com/dart-lang/site-shared/blob/main/doc/writing-for-dart-and-flutter-websites.md#asides)
-
-## Warnings
-
-```markdown
-:::warning
-Warning text goes here.
+:::secondary What's the point? 
+Note text goes here.
 :::
 ```
 
