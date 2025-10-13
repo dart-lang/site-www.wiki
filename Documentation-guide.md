@@ -97,6 +97,7 @@ The following aside types are supported:
 | `recommend` | Green | Recommended | Lightning bolt |
 | `flutter-note` | Blue | Flutter note | Flutter logo |
 | `version-note` | Blue | Version note | Git-like merge logo |
+| `experimental` | Red | Experimental | Wrench and hammer |
 | `secondary` | Grey | -- | -- |
 
 ### Custom aside title
