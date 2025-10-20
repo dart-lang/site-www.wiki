@@ -351,7 +351,7 @@ As part of each release, each feature marked as experimental should be reviewed 
 
 ### Github
 
-* Writing team members: If you are member of the Flutter or Dart writing team, your documentation PR is staged automatically when you create or update the PR.
+* Writing team members: If you are member of the Flutter or Dart writing team, your documentation PR is staged automatically when you create or update the PR. If the retention period for the staged project expires and a preview is no longer available you can re-stage your project by adding a comment called `/gcbrun` to your PR.
 
 * Other contributors: Only writing team members can stage document PRs on GitHub. Contact a member of the writing team. A writing team member will add a comment called `/gcbrun` to your PR and this will stage your PR. 
 
