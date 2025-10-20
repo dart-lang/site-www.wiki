@@ -346,3 +346,21 @@ the `private-named-parameters` [experiment flag enabled][experiment].
 ```
 
 As part of each release, each feature marked as experimental should be reviewed for accuracy, either being updated for the current state, transitioned to a [released feature note](#released-future), or being completely removed if the experiment has ended.
+
+## Stage your docs
+
+### Github
+
+* Writing team members: If you are member of the Flutter or Dart writing team, your documentation PR is staged automatically when you create or update the PR.
+
+* Other contributors: Only writing team members can stage document PRs on GitHub. Contact a member of the writing team. A writing team member will add a comment called `/gcbrun` to your PR and this will stage your PR. 
+
+### On your personal computer
+
+To stage a documentation project on your personal computer, open a terminal and execute this command:
+
+```
+./dash_site serve
+```
+
+Then open a Chrome web browser and go to this URL: http://localhost:4000/
