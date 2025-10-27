@@ -16,6 +16,7 @@ You can use the following variables in the Dart documentation.
 | `{{site.dart-api}}` | | `https://api.dart.dev` |
 |  | `{{site.dart-site}}` | `https:dart.dev` |
 | `{{site.flutter-docs}}` |  | `https://docs.flutter.dev` |
+| `{{site.dartpad}}` | `{{site.dartpad}}` | `https://dartpad.dev/`
 
 ## Semantic line breaks
 
