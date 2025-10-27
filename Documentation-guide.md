@@ -8,12 +8,12 @@ Follow the [Google Developer Documentation Style Guide](https://developers.googl
 
 You can use the following variables in the Dart documentation.
 
-| Variable | Result
-| -------- | ------- |
-| `{{site.dart_api}}`  | `https://api.dartlang.org` |
-| `{{site.data.pkg-vers.SDK.channel}}` | `stable` or `dev` |
-| `{{site.repo.dart.sdk}}` | `https://api.dart.dev` |
-| `{{site.dart-api}}` | `https://api.dart.dev` |
+| Dart Variable | Flutter Variable | Result
+| -------- | ------- | ------- |
+| `{{site.dart_api}}`  | | `https://api.dartlang.org` |
+| `{{site.data.pkg-vers.SDK.channel}}` | | `stable` or `dev` |
+| `{{site.repo.dart.sdk}}` | | `https://api.dart.dev` |
+| `{{site.dart-api}}` | | `https://api.dart.dev` |
 
 ## Semantic line breaks
 
