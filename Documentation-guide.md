@@ -14,6 +14,8 @@ You can use the following variables in the Dart documentation.
 | `{{site.data.pkg-vers.SDK.channel}}` | | `stable` or `dev` |
 | `{{site.repo.dart.sdk}}` | | `https://api.dart.dev` |
 | `{{site.dart-api}}` | | `https://api.dart.dev` |
+|  | `{{site.dart-site}}` | `https:dart.dev` |
+| `{{site.flutter-docs}}` |  | `https://docs.flutter.dev` |
 
 ## Semantic line breaks
 
