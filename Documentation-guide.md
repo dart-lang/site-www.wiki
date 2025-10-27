@@ -370,3 +370,38 @@ To stage a documentation project on your personal computer, open a terminal and 
 ```
 
 Then open a Chrome web browser and go to this URL: http://localhost:4000/
+
+## Redirects
+
+If a page or section of a page has moved or been renamed, create a redirect.
+
+For example, these need redirects:
+
+```
+# topic is moved
+lang/if-elements.md => lang/collections/if-elements.md
+
+# topic is renamed
+lang/if-elements.md => lang/if-and-for-elements.md
+
+# section in topic is renamed
+lang/elements#for => lang/elements#if-and-for
+```
+
+To add a redirect, find the `firebase.json` in your project and add a new line in it that looks like this:
+
+```
+{ "source": "/platform-integration/linux/install-linux", "destination": "/platform-integration/linux/setup", "type": 301 },
+```
+
+Make sure to add this inside of `redirects`:
+
+```
+{
+  "hosting": {
+    ...
+    "redirects": [
+      ...
+      { "source": "/platform-integration/linux/install-linux", "destination": "/platform-integration/linux/setup", "type": 301 },
+    ]
+```
