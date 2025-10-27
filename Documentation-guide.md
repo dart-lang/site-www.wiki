@@ -18,7 +18,8 @@ You can use the following variables in the Dart documentation.
 |  | `{{site.dart-site}}` | `https:dart.dev` |
 | `{{site.flutter-docs}}` |  | `https://docs.flutter.dev` |
 | `{{site.dartpad}}` | `{{site.dartpad}}` | `https://dartpad.dev/` |
-| `{{site.pub-pkg}}` | `{{site.pub-pkg}}` | `https://pub.dev/packages`
+| `{{site.pub-pkg}}` | `{{site.pub-pkg}}` | `https://pub.dev/packages` |
+| | `{{site.repo.dart.org}}` | `https://github.com/dart-lang/`
 
 ## Semantic line breaks
 
