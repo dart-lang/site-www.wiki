@@ -388,7 +388,7 @@ lang/if-elements.md => lang/if-and-for-elements.md
 lang/elements#for => lang/elements#if-and-for
 ```
 
-To add a redirect, find the `firebase.json` in your project and add a new line in it that looks like this:
+To add a redirect, find the `firebase.json` in your project and add a new **alphabetically ordered** line in it that looks like this:
 
 ```
 { "source": "/platform-integration/linux/install-linux", "destination": "/platform-integration/linux/setup", "type": 301 },
