@@ -272,9 +272,14 @@ The macOS versions listed on the [Get the Dart SDK page](https://dart.dev/get-da
 
 A technical writer should review diagnostic messages that go into the Dart or Dart package codebase. Messages are usually stored in `messages.yaml` files. 
 
-### Changelogs
+### Changelog
 
-A technical writer should review changelogs as needed. The changelog is usually the `CHANGELOG.md` file and should follow the [Google Developer Documentation Style Guide](https://developers.google.com/style).
+To update the changelog on the docs site:
+
+1. Open Antigravity and use this prompt:
+   (replace x with the version to add): "Update Changelog to x.xx"
+2. Look carefully over the changes made to the changelog.json file.
+3. Submit your PR for review.
 
 ## Terms and definitions
 
